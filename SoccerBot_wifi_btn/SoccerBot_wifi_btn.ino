@@ -186,7 +186,7 @@ void move(int l1, int l2, int r1, int r2) {
   analogWrite(rightMotor2, r2);
   
   lastMoveTime = millis();
-  isMoving = (l1 != 0 || l2 != 0 || l3 != 0 || l4 != 0);
+  isMoving = (l1 != 0 || l2 != 0 || r1 != 0 || r2 != 0);
 }
 
 void moveForward(){
