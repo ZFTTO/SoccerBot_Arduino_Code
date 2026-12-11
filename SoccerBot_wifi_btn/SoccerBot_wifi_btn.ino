@@ -36,6 +36,20 @@ const char* htmlPage = R"rawliteral(
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
         <title>Soccer Bot C3</title>
         <style>
+        
+            /* Prevent text selection on the controller */
+            html, body, body * {
+                -webkit-user-select: none !important;
+                user-select: none !important;
+                -webkit-touch-callout: none !important;
+                -webkit-tap-highlight-color: transparent;
+            }
+            
+            /* Prevent browser gestures on control buttons */
+            .btn, .btn-kick {
+                touch-action: none;
+            }
+
             body {
                 font-family: sans-serif;
                 background: #f0f2f5;
